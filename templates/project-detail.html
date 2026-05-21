@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Project Details | AQARAT</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #000000;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-300 antialiased overflow-x-hidden">
+
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#D8B676]/5 rounded-full blur-[150px] pointer-events-none z-0"></div>
+
+    <header class="w-full z-50 bg-black/40 backdrop-blur-md border-b border-white/5 py-6 sticky top-0">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex justify-between items-center"> 
+            <div class="flex items-center space-x-2 font-bold text-xl tracking-wider text-[#D8B676] cursor-pointer"> 
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h4v-6h6v6h4v-8h3L12 3zm1 11h-2v-2h2v2zm0-4h-2V7h2v3z" /></svg>
+                <span class="text-white">aqarat</span>
+            </div>
+            <div>
+                <a href="index.html#services" class="text-xs border border-white/10 text-white bg-white/5 hover:bg-[#D8B676] hover:text-black rounded-full px-6 py-2.5 font-medium transition duration-300 flex items-center space-x-2">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+                    <span>Back to Portfolio</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 pt-12 pb-32">
+        
+        <div class="flex items-center space-x-3 text-[11px] uppercase tracking-[0.2em] text-gray-500 mb-8 font-mono">
+            <a href="index.html">Home</a> <span>/</span> <span>Projects</span> <span>/</span> <span id="meta-tag-category" class="text-[#D8B676]">Development</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+            <div class="lg:col-span-8 space-y-4">
+                <div class="flex items-center gap-3">
+                    <span class="bg-[#D8B676] text-black text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Active Asset</span>
+                    <span id="badge-status" class="border border-white/10 text-white/60 text-[10px] font-mono uppercase tracking-widest px-3 py-1 rounded-full">Residential</span>
+                </div>
+                <h1 id="project-title" class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">Loading Project...</h1>
+                <p class="text-gray-400 font-mono text-xs flex items-center space-x-2">
+                    <svg class="w-4 h-4 text-[#D8B676]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                    <span id="project-location">Location Loading...</span>
+                </p>
+            </div>
+            <div class="lg:col-span-4 lg:text-right pt-2">
+                <p class="text-gray-500 text-xs uppercase tracking-widest font-mono mb-1">Starting Allocation</p>
+                <p id="project-price" class="text-3xl sm:text-4xl font-extrabold text-[#D8B676] font-serif">---</p>
+            </div>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl mb-12">
+            <p class="text-[10px] font-mono uppercase tracking-widest text-gray-500 mb-4">// Development Partnership</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="flex items-center space-x-4 border-r border-white/5 last:border-0">
+                    <div class="w-10 h-10 rounded-full bg-[#D8B676]/10 flex items-center justify-center text-[#D8B676] font-bold text-sm">AV</div>
+                    <div>
+                        <h4 class="text-white text-sm font-semibold">Aqarat Ventures</h4>
+                        <p class="text-xs text-gray-500 font-mono">Co-Developer</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-full bg-[#D8B676]/10 flex items-center justify-center text-[#D8B676] font-bold text-sm">ET</div>
+                    <div>
+                        <h4 class="text-white text-sm font-semibold">Etihad Town</h4>
+                        <p class="text-xs text-gray-500 font-mono">Land & Master Plan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full h-[400px] sm:h-[550px] rounded-[32px] overflow-hidden border border-white/10 relative shadow-2xl mb-6">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10"></div>
+            <img id="project-hero-img" src="" alt="Project Showcase" class="w-full h-full object-cover">
+            <div class="absolute bottom-8 left-8 z-20 max-w-xl">
+                <h2 id="project-tagline" class="text-xl sm:text-2xl font-normal text-white font-serif leading-snug">---</h2>
+            </div>
+        </div>
+
+        <div id="project-gallery-container" class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-16">
+            </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-24">
+            <div class="glass-panel p-6 rounded-2xl border-l-2 border-l-[#D8B676]">
+                <span class="text-[10px] text-gray-500 uppercase tracking-widest block font-mono mb-1">Booking Allocation</span>
+                <span id="metric-booking" class="text-base sm:text-lg font-bold text-white block">---</span>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl border-l-2 border-l-[#D8B676]">
+                <span class="text-[10px] text-gray-500 uppercase tracking-widest block font-mono mb-1">Payment Strategy</span>
+                <span id="metric-monthly" class="text-base sm:text-lg font-bold text-white block">---</span>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl border-l-2 border-l-[#D8B676]">
+                <span class="text-[10px] text-gray-500 uppercase tracking-widest block font-mono mb-1">Plan Timeline</span>
+                <span id="metric-plan" class="text-base sm:text-lg font-bold text-white block">---</span>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl border-l-2 border-l-[#D8B676]">
+                <span class="text-[10px] text-gray-500 uppercase tracking-widest block font-mono mb-1">Framework Quality</span>
+                <span id="metric-type" class="text-base sm:text-lg font-bold text-white block">---</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-24">
+            <div class="lg:col-span-4">
+                <span class="text-xs uppercase tracking-[0.2em] font-mono text-[#D8B676] block">// Overview Matrix</span>
+                <h3 id="about-heading" class="text-2xl sm:text-3xl font-normal text-white font-serif mt-2">About this Project</h3>
+            </div>
+            <div id="insights-container" class="lg:col-span-8 divide-y divide-white/5 text-sm text-gray-400">
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-24">
+            <div class="glass-panel p-8 rounded-[24px]">
+                <h4 class="text-sm uppercase tracking-widest font-mono text-[#D8B676] mb-6">Core Architectural Highlights</h4>
+                <ul id="highlights-container" class="space-y-4 text-sm text-gray-400"></ul>
+            </div>
+            <div class="glass-panel p-8 rounded-[24px]">
+                <h4 class="text-sm uppercase tracking-widest font-mono text-[#D8B676] mb-6">Premium Spatial Amenities</h4>
+                <div id="amenities-container" class="grid grid-cols-2 gap-4 text-sm text-gray-400"></div>
+            </div>
+        </div>
+
+        <div id="floor-plans-section" class="mb-24">
+            <span class="text-xs uppercase tracking-[0.2em] font-mono text-[#D8B676] block mb-2">// Structural Blueprints</span>
+            <h4 class="text-2xl sm:text-3xl font-normal text-white font-serif mb-8">Floor Plans & Layouts</h4>
+            <div id="floor-plans-container" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </div>
+
+        <div id="payment-plan-section" class="mb-24 glass-panel p-8 rounded-[32px]">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-white/5 pb-6 mb-8 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] font-mono text-[#D8B676] block">// Commercial Framework</span>
+                    <h4 id="payment-plan-title" class="text-2xl font-serif text-white mt-1">Payment Strategy Plan</h4>
+                </div>
+                <button class="bg-white/5 border border-white/10 hover:border-[#D8B676] text-white text-xs font-semibold font-mono px-6 py-3 rounded-full transition duration-300 flex items-center space-x-2">
+                    <svg class="w-4 h-4 text-[#D8B676]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                    <span>Download Plan (PDF)</span>
+                </button>
+            </div>
+            <div id="payment-steps-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+
+        <div class="glass-panel rounded-[32px] p-8 sm:p-12 relative overflow-hidden mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 space-y-3">
+                    <span class="text-xs uppercase tracking-[0.2em] font-mono text-[#D8B676] block">// Elite Consultation</span>
+                    <h4 class="text-3xl font-normal text-white font-serif">Speak with an Advisor</h4>
+                    <p class="text-gray-400 text-sm">Schedule a direct structural walk-through and custom plan review.</p>
+                </div>
+                <div class="lg:col-span-7 flex flex-wrap gap-3 justify-end items-center">
+                    
+                    <a href="ai-agent.html" class="bg-white/5 border border-white/10 text-white text-xs uppercase font-bold px-6 py-4 rounded-full transition hover:border-[#D8B676] hover:bg-white/10 flex items-center space-x-2 cursor-pointer group inline-flex">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D8B676] opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-[#D8B676]"></span>
+                        </span>
+                        <span class="font-mono text-gray-400 group-hover:text-white transition">AI Support Active</span>
+                    </a>
+                    
+                    <a href="https://wa.me/923482004383" target="_blank" class="bg-white/5 border border-white/10 text-white text-xs uppercase font-bold px-6 py-4 rounded-full transition hover:border-[#D8B676]">WhatsApp Us</a>
+                    
+                    <a href="tel:+923481112727" class="bg-[#D8B676] text-black text-xs uppercase font-bold px-6 py-4 rounded-full transition hover:bg-white">Call +92 348 1112727</a>
+                    
+                    <p class="text-[10px] text-gray-500 font-mono w-full text-right mt-2">Mon to Sat · 10:00 to 19:00</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const projectsData = {
+            "pa9": {
+                title: "PA9 Apartment",
+                location: "Liberty Hill LN, Independence Village, VA",
+                category: "Residential Suite",
+                badge: "Delivered",
+                price: "$1.4M Value",
+                heroImg: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=90",
+                galleryImages: [
+                    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80"
+                ],
+                tagline: "A masterclass in minimal, high-end highrise architecture.",
+                aboutHeading: "About this Project",
+                metrics: { booking: "Fully Custom", monthly: "Private Capital", plan: "Completed", type: "Ultra Luxury Apartment" },
+                insights: [
+                    "Bespoke interior execution using imported premium Nordic materials.",
+                    "Floor-to-ceiling glass design maximizing open valley panoramas.",
+                    "Smart home neural automation tracking lighting, clima, and security layers.",
+                    "Integrated high-speed EV parking bays mapped inside the layout structure."
+                ],
+                highlights: ["Dual-aspect corner layout", "Private sky terrace access", "Concierge 24/7 lobby structure", "Bespoke Italian kitchen fitouts"],
+                amenities: ["Rooftop Deck", "Smart Locks", "Infinity Pool", "Private Wine Vault"],
+                floorPlans: [
+                    { title: "Standard Premium Layout", desc: "Approx. 2,657 sq.ft. covered area with optimized luxury design patterns." }
+                ],
+                paymentPlanTitle: "Custom Allocation Framework",
+                paymentSteps: [
+                    { label: "Token Allocation", value: "Capital Contract" }
+                ]
+            },
+            "k-residence": {
+                title: "K Residence",
+                location: "Executive Block, Etihad Town Phase 2, Lahore",
+                category: "Development",
+                badge: "Booking Open",
+                price: "PKR 85 Lac",
+                heroImg: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=90",
+                galleryImages: [
+                    "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80"
+                ],
+                tagline: "Developed by Aqarat Ventures × Etihad Town · Located in Lahore",
+                aboutHeading: "What defines Executive Townhouses.",
+                metrics: { booking: "20% On Booking", monthly: "PKR 68,000 / mo", plan: "2.5 Year Lifecycle", type: "Easy Installment Plan" },
+                insights: [
+                    "A joint development between Aqarat Ventures and Etihad Town inside Phase 2's Executive Block.",
+                    "Each home sits inside a six unit terrace built across a pair of five marla plots, with a modern facade and thoughtfully zoned interior.",
+                    "Residents share private parks, walking lanes and 24/7 security inside an LDA approved gated community.",
+                    "Minutes from Ring Road, Raiwind Road and Lahore International Airport, so the daily commute, Sunday brunch and airport runs all stay short.",
+                    "A flexible 3 year installment plan keeps entry accessible without compromising on finish or location."
+                ],
+                highlights: [
+                    "Designer 2 bedroom townhomes",
+                    "Six unit clusters across a pair of 5 marla plots",
+                    "LDA approved gated community",
+                    "10 minutes to Ring Road Interchange",
+                    "3 year easy installment plan",
+                    "Walk-in distance to communal parks"
+                ],
+                amenities: [
+                    "Gated Security",
+                    "Community Parks",
+                    "Wide Carpeted Roads",
+                    "Designated Parking",
+                    "Mosque & School",
+                    "Commercial Hub"
+                ],
+                floorPlans: [
+                    { 
+                        title: "2-Bed Executive Townhouse", 
+                        desc: "Approx. 1,000 sq.ft. covered | 2 Bedrooms · 3 Baths | Open-plan living and dining | Private rear courtyard | Master suite with attached bath | Designated rooftop terrace" 
+                    }
+                ],
+                paymentPlanTitle: "2.5 Year Easy Installment Plan",
+                paymentSteps: [
+                    { label: "01 / Booking", value: "20%" },
+                    { label: "02 / Confirmation (within 30 days)", value: "10%" },
+                    { label: "03 / 30 Monthly Installments", value: "50%" },
+                    { label: "04 / 5 Half-Yearly Installments", value: "20%" }
+                ]
+            },
+            "512-residential": {
+                title: "512 Residential",
+                location: "Main Boulevard Block, DHA Phase 6, Lahore",
+                category: "Premium Complex",
+                badge: "Under Construction",
+                price: "PKR 4.5 Crore",
+                heroImg: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=90",
+                galleryImages: [
+                    "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+                ],
+                tagline: "Monolithic engineering tailored for upscale contemporary families.",
+                aboutHeading: "About this Project",
+                metrics: { booking: "15% Downpayment", monthly: "PKR 180,000 / mo", plan: "3 Year Execution", type: "Quarterly Adjustments" },
+                insights: [
+                    "Engineered concrete framework structural layout built to withstand high seismic events.",
+                    "Sleek architectural brass screens for passive cooling solar layout orientation.",
+                    "Dedicated double height basement levels for secure occupant vehicle management."
+                ],
+                highlights: ["Double height entry layouts", "Structural warranty certificates", "Solar battery energy integration"],
+                amenities: ["Underground Parking", "Solar Powered Grid", "High Speed Elevators"],
+                floorPlans: [
+                    { title: "Standard Luxury Block layout", desc: "Detailed spaces mapped for urban comfort." }
+                ],
+                paymentPlanTitle: "DHA Development Schedule Plan",
+                paymentSteps: [
+                    { label: "Downpayment Allocation", value: "15%" }
+                ]
+            },
+            "vivo": {
+                title: "Vivo Apartment",
+                location: "Gulberg III, Main Boulevard, Lahore",
+                category: "Premium Penthouses",
+                badge: "Selling Fast",
+                price: "PKR 2.8 Crore",
+                heroImg: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=90",
+                galleryImages: [
+                    "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1600566752229-2734f5f9de18?auto=format&fit=crop&w=800&q=80"
+                ],
+                tagline: "Urban luxury apartments hovering elegantly above Gulberg’s retail heart.",
+                aboutHeading: "About this Project",
+                metrics: { booking: "10% Token Entry", monthly: "PKR 125,000 / mo", plan: "1.5 Year Transition", type: "Semi-Furnished Handover" },
+                insights: [
+                    "A vibrant modern living experience centered at the focal core of Gulberg III.",
+                    "Expansive multi-tier layouts with embedded glassmorphic privacy glazing systems."
+                ],
+                highlights: ["Panoramic retail district views", "Semi-furnished custom setups"],
+                amenities: ["Sky Lounge Access", "Wellness Spa Center"],
+                floorPlans: [
+                    { title: "Urban Penthouse Grid Map", desc: "Open layout configurations optimized for luxury." }
+                ],
+                paymentPlanTitle: "Standard Commercial Installments",
+                paymentSteps: [
+                    { label: "Token Initial Entry", value: "10%" }
+                ]
+            }
+        };
+
+        const urlParams = new URLSearchParams(window.location.search);
+        let selectedProjectKey = urlParams.get('project');
+
+        if (!selectedProjectKey) {
+            selectedProjectKey = localStorage.getItem('selectedProject') || 'pa9';
+        }
+
+        const currentProject = projectsData[selectedProjectKey];
+        if (currentProject) {
+            document.getElementById('page-title').innerText = `${currentProject.title} | AQARAT`;
+            document.getElementById('project-title').innerText = currentProject.title;
+            document.getElementById('project-location').innerText = currentProject.location;
+            document.getElementById('meta-tag-category').innerText = currentProject.category;
+            document.getElementById('badge-status').innerText = currentProject.badge;
+            document.getElementById('project-price').innerText = currentProject.price;
+            document.getElementById('project-hero-img').src = currentProject.heroImg;
+            document.getElementById('project-tagline').innerText = currentProject.tagline;
+            document.getElementById('about-heading').innerText = currentProject.aboutHeading;
+            
+            document.getElementById('metric-booking').innerText = currentProject.metrics.booking;
+            document.getElementById('metric-monthly').innerText = currentProject.metrics.monthly;
+            document.getElementById('metric-plan').innerText = currentProject.metrics.plan;
+            document.getElementById('metric-type').innerText = currentProject.metrics.type;
+
+            // Render Gallery Images
+            const galleryContainer = document.getElementById('project-gallery-container');
+            if(currentProject.galleryImages && currentProject.galleryImages.length > 0) {
+                galleryContainer.innerHTML = currentProject.galleryImages.map(imgUrl => `
+                    <div class="h-28 sm:h-44 rounded-2xl overflow-hidden border border-white/5 shadow-md">
+                        <img src="${imgUrl}" alt="Gallery Space" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    </div>
+                `).join('');
+            } else {
+                galleryContainer.style.display = 'none';
+            }
+
+            const insightsContainer = document.getElementById('insights-container');
+            insightsContainer.innerHTML = currentProject.insights.map((text, idx) => `
+                <div class="py-4 flex items-start space-x-6 group">
+                    <span class="text-xs font-mono text-[#D8B676] pt-0.5">0${idx + 1}</span>
+                    <p class="text-gray-400 group-hover:text-white transition duration-300 leading-relaxed">${text}</p>
+                </div>
+            `).join('');
+
+            const highlightsContainer = document.getElementById('highlights-container');
+            highlightsContainer.innerHTML = currentProject.highlights.map(text => `
+                <li class="flex items-center space-x-3">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D8B676]"></span>
+                    <span>${text}</span>
+                </li>
+            `).join('');
+
+            const amenitiesContainer = document.getElementById('amenities-container');
+            amenitiesContainer.innerHTML = currentProject.amenities.map(text => `
+                <div class="p-3 bg-white/[0.02] border border-white/5 rounded-xl flex items-center space-x-3">
+                    <span class="w-1 h-1 rounded-full bg-[#D8B676]"></span>
+                    <span>${text}</span>
+                </div>
+            `).join('');
+
+            // Dynamic Blueprints Injection
+            const floorPlansContainer = document.getElementById('floor-plans-container');
+            floorPlansContainer.innerHTML = currentProject.floorPlans.map(plan => `
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-[#D8B676]/30 transition duration-300">
+                    <h5 class="text-white text-base font-semibold mb-2 font-serif">${plan.title}</h5>
+                    <p class="text-xs text-gray-400 leading-relaxed">${plan.desc}</p>
+                </div
+            `).join('');
+
+            // Dynamic Payment Plan Architecture Injection
+            document.getElementById('payment-plan-title').innerText = currentProject.paymentPlanTitle;
+            const stepsContainer = document.getElementById('payment-steps-container');
+            stepsContainer.innerHTML = currentProject.paymentSteps.map(step => `
+                <div class="p-4 bg-white/[0.01] border border-white/5 rounded-xl">
+                    <p class="text-[10px] text-gray-500 font-mono mb-2 uppercase">${step.label}</p>
+                    <p class="text-2xl font-bold text-white font-serif tracking-tight">${step.value}</p>
+                </div>
+            `).join('');
+        }
+        // Function to invoke the Backend AI Sales/Support Agent
+        function triggerAIAgent() {
+            console.log("Initializing AI Agent Core via Backend...");
+            
+            // Agar aapka virtual layout bot widget script global window object par hai:
+            if (window.AQARAT_AI_AGENT) {
+                window.AQARAT_AI_AGENT.openVoiceOrChatDrawer();
+            } else {
+                // Fallback placeholder code agar widget script load na ho ya custom integration ho
+                alert("Connecting to AQARAT Intelligent AI Virtual Agent...");
+            }
+        }
+    </script>
+</body>
+</html>
